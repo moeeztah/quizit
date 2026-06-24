@@ -1,0 +1,68 @@
+{
+  "title": "Security+ Sample",
+  "questions": [
+    {
+      "q": "Which type of attack involves an attacker intercepting and relaying communication between two parties without their knowledge?",
+      "options": ["Phishing", "Man-in-the-middle", "SQL injection", "Brute force"],
+      "answer": [1],
+      "explanation": "A man-in-the-middle (MITM) attack secretly intercepts and possibly alters communication between two parties."
+    },
+    {
+      "q": "What does the 'A' in the CIA triad stand for?",
+      "options": ["Authentication", "Authorization", "Availability", "Auditing"],
+      "answer": [2],
+      "explanation": "CIA = Confidentiality, Integrity, Availability."
+    },
+    {
+      "q": "Which of the following are examples of multifactor authentication factors? (Select all that apply)",
+      "options": ["Something you know", "Something you have", "Something you are", "Something you bought"],
+      "answer": [0, 1, 2],
+      "explanation": "The classic MFA factor categories are knowledge (know), possession (have), and inherence (are)."
+    },
+    {
+      "q": "Which control type is a security guard considered?",
+      "options": ["Technical", "Administrative", "Physical", "Detective"],
+      "answer": [2],
+      "explanation": "A security guard is a physical control, though it can also serve a detective function."
+    },
+    {
+      "q": "What is the primary purpose of a digital certificate?",
+      "options": [
+        "Encrypt files at rest",
+        "Bind a public key to an identity",
+        "Compress network traffic",
+        "Authenticate local user logins"
+      ],
+      "answer": [1],
+      "explanation": "A digital certificate, issued by a CA, binds a public key to a verified identity."
+    },
+    {
+      "q": "Which of these are common indicators of a phishing email? (Select all that apply)",
+      "options": [
+        "Urgent or threatening language",
+        "Mismatched or spoofed sender domain",
+        "Valid SPF/DKIM/DMARC pass",
+        "Unexpected attachments or links"
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Urgency, spoofed domains, and unexpected links/attachments are classic phishing red flags; a clean SPF/DKIM/DMARC pass does not indicate phishing."
+    },
+    {
+      "q": "Which backup type only copies data changed since the last full backup, regardless of any incremental backups since?",
+      "options": ["Full", "Incremental", "Differential", "Snapshot"],
+      "answer": [2],
+      "explanation": "A differential backup captures all changes since the last full backup; incremental only captures changes since the last backup of any type."
+    },
+    {
+      "q": "What is the main goal of a honeypot?",
+      "options": [
+        "Encrypt sensitive traffic",
+        "Lure and study attackers in an isolated decoy system",
+        "Patch vulnerable systems automatically",
+        "Provide load balancing for web servers"
+      ],
+      "answer": [1],
+      "explanation": "A honeypot is a decoy system designed to attract attackers so defenders can observe tactics and divert them from real assets."
+    }
+  ]
+}

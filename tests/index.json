@@ -1,0 +1,8 @@
+{
+  "tests": [
+    { "id": "network-plus", "title": "CompTIA Network+ (N10-009)", "file": "network-plus.json" },
+    { "id": "ccna", "title": "Cisco CCNA (200-301)", "file": "ccna.json" },
+    { "id": "ccnp-encor-ospf", "title": "CCNP ENCOR – OSPF", "file": "ccnp-encor-ospf.json" },
+    { "id": "security-plus-sample", "title": "Security+ Sample", "file": "security-plus-sample.json" }
+  ]
+}
